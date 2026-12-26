@@ -1,81 +1,100 @@
-<!-- Encabezado animado -->
+<!-- Animated header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=185FA5&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Samuel+%F0%9F%91%8B;Sr.+Frontend+Engineer+%7C+Full+Stack;Maestria+en+Inteligencia+Artificial;Building+things+that+actually+work+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=185FA5&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Samuel+Eduardo+Santamar%C3%ADa;Full+Stack+Software+Engineer;8%2B+Years+Building+Software;Master's+Student+in+Artificial+Intelligence" alt="Animated introduction: Samuel Eduardo Santamaría, Full Stack Software Engineer" />
+
+  **Full Stack Software Engineer | .NET & Angular | Software Architecture | Artificial Intelligence**
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## About Me
 
-Soy ingeniero de software con **8+ años** construyendo plataformas que la gente usa de verdad — desde sistemas electorales de operación crítica hasta dashboards analíticos para una de las empresas de manufactura más grandes del mundo (**CEMEX**).
+I'm a **software engineer with 8+ years of experience** building web applications and enterprise platforms, including **mission-critical electoral systems** and **analytics dashboards for CEMEX**.
 
-Me muevo cómodo entre el frontend y el backend, los componentes reutilizables y la integración con APIs. Actualmente curso una **Maestría en Inteligencia Artificial** y estoy explorando cómo conectar lo que sé construir con lo que la IA puede hacer.
+I work across the full stack, from designing APIs and databases to building maintainable user interfaces. My core strengths are **C# / .NET, Angular, Vue.js, TypeScript, and SQL**, with a focus on **Clean Architecture, SOLID principles, and scalable software design**.
+
+I'm currently pursuing a **Master's degree in Artificial Intelligence**, exploring how machine learning, computer vision, and intelligent systems can solve real-world problems.
+
+- **What I build:** Enterprise applications, APIs, dashboards, and SaaS platforms.
+- **How I work:** Clean code, reusable components, thoughtful architecture, and continuous improvement.
+- **What I'm exploring:** Applied AI, machine learning, and AI-powered software products.
 
 ---
 
-## 🛠️ Stack técnico
+## Tech Stack
 
 ### Frontend
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-### Backend
+### Backend & Architecture
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-334155?style=for-the-badge)
+![CQRS](https://img.shields.io/badge/CQRS-475569?style=for-the-badge)
 
-### Móvil
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Bases de datos
+### Databases
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-64748B?style=for-the-badge)
 
-### 🤖 IA — en formación activa
-![Python](https://img.shields.io/badge/ML%20%7C%20NLP-185FA5?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/Sistemas%20Cognitivos-412991?style=for-the-badge&logo=openai&logoColor=white)
+### Cloud & Tools
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### AI & Machine Learning — Currently Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-185FA5?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-185FA5?style=for-the-badge)
+![MLOps](https://img.shields.io/badge/MLOps-412991?style=for-the-badge)
 
 ---
 
-## 📊 GitHub Stats
- 
+## What I'm Working On
+
+- **SaaS development:** Designing multi-tenant business platforms using **.NET, Angular, and PostgreSQL**.
+- **Software architecture:** Applying **Clean Architecture, CQRS, and SOLID** to maintainable backend systems.
+- **Applied AI:** Studying **machine learning and computer vision** and exploring their use in practical applications.
+
+> Some of my professional work is proprietary, so not every project is available in public repositories.
+
+---
+
+## GitHub Activity
+
+<!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub username. -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=default&ring=185FA5&fire=185FA5&currStreakLabel=185FA5&border=e5e7eb" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=default&ring=185FA5&fire=185FA5&currStreakLabel=185FA5&border=e5e7eb" alt="GitHub contribution streak" />
 </div>
 
 ---
 
-## 📚 Maestría en IA — materias que estoy cursando
+## Master's Degree in Artificial Intelligence
 
-| Módulo | Área |
-|--------|------|
-| Aprendizaje Automático | ML & estadística |
-| Procesamiento del Lenguaje Natural | NLP |
-| Percepción Computacional | Visión por computadora |
-| IA y Computación Cognitiva | Sistemas inteligentes |
-| Razonamiento y Planificación Automática | Agentes autónomos |
-| Sistemas Cognitivos Artificiales | Cognición computacional |
-| Investigación en IA | Metodología |
-| Innovación en IA | Aplicaciones reales |
+My graduate studies cover topics such as:
+
+| Area | Topics |
+|------|--------|
+| Machine Learning | Predictive models, statistics, and model evaluation |
+| Natural Language Processing | Language understanding and text analysis |
+| Computer Vision | Image processing and visual recognition |
+| Cognitive AI | Intelligent and cognitive systems |
+| Automated Reasoning & Planning | Decision-making and intelligent agents |
+| AI Research & Innovation | Research methods and real-world applications |
 
 ---
 
-## 📬 Contacto
+## Connect With Me
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](http://linkedin.com/in/samuel-eduardo-santamar%C3%ADa-mena-16b3a4126)
+  <a href="https://www.linkedin.com/in/samuel-eduardo-santamar%C3%ADa-mena-16b3a4126/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+  </a>
 </div>
-
----
-
